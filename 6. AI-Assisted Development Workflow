@@ -1,2 +1,79 @@
-# AI-Assisted Development Workflow
-mnvjhmh
+## AI-Assisted Engineering Workflow
+
+AI tools were used throughout this project, from initial system planning and code development to research analysis, signal processing and interactive visualisation.
+
+### Explore the Project
+
+**1. Interactive Bearing Fault Visualisation Dashboard**
+
+[**Launch Live Dashboard →**](YOUR_WEBSITE_LINK)
+
+An interactive application developed with Claude to explore representative changes in bearing vibration signals across different fault-severity levels.
+
+**2. Experimental Results and Model Evaluation**
+
+- [RMS Variation Plots](YOUR_RMS_RESULTS_LINK)
+- [Confusion Matrices and Model Comparisons](YOUR_CONFUSION_MATRIX_LINK)
+- [Project Implementation and Results](YOUR_PROJECT_RESULTS_LINK)
+
+**3. Python Implementation**
+
+[View Python Implementation in Google Colab](YOUR_COLAB_LINK)
+
+*The notebook is shared for viewing and contains the code and outputs from the project implementation.*
+
+---
+
+### AI-Assisted Development
+
+#### 1. Project Ideation and System Architecture
+
+- Used ChatGPT to explore potential applications of AI in Mechanical Engineering and identify a suitable project direction.
+- Used Claude to develop the initial workflow of an end-to-end bearing fault detection system.
+- Iteratively refined the proposed architecture, particularly the data acquisition, transmission, storage and machine-learning pipeline.
+
+#### 2. Code Development and System Implementation
+
+Google Colab was used as the primary coding environment for Python and Arduino-based implementation.
+
+- **Machine Learning:** Adapted foundational machine-learning code from an IIT Madras online course to suit the project's bearing fault classification requirements.
+- **Data Acquisition and Transmission:** Used Claude-assisted code generation and refinement for vibration data collection, ESP32-based data transmission and data storage on the computer.
+- **Iterative Development:** Provided prompts describing the required functionality, tested the generated code and refined it through successive iterations whenever the implementation did not produce the intended results.
+- **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for evaluating the collected data and model performance.
+
+#### 3. Research Analysis and Signal Processing
+
+- Used SciSpace and Claude to analyse relevant research papers, extract important concepts and understand their potential application to the project.
+- Studied a research approach involving multi-frequency narrowband filtering for noise reduction.
+- Used Claude to understand the underlying concepts and interpret the research methodology.
+- Adapted the approach to the project's vibration signals and implemented the filtering procedure using Python in Google Colab.
+
+#### 4. Machine Learning Model Evaluation
+
+- Implemented and compared multiple classification algorithms, including K-Nearest Neighbours (KNN) and Support Vector Classifier (SVC).
+- Evaluated model predictions using confusion matrices and comparisons between actual and predicted labels.
+- Identified a class-wise prediction issue with SVC: despite showing higher overall accuracy, it incorrectly classified healthy samples as faulty in the imbalanced experimental dataset.
+- Examined the prediction results rather than relying solely on overall accuracy and selected KNN as the more suitable model for the experimental dataset.
+
+#### 5. Interactive Visualisation Dashboard
+
+The dashboard was developed with Claude to support the visual presentation of the project.
+
+- Implemented interactive fault-severity controls.
+- Enabled real-time exploration of representative vibration signals in the time and frequency domains.
+- Used the dashboard to demonstrate how vibration characteristics can vary across healthy and faulty bearing conditions at different severity levels.
+
+*Note: The severity-dependent signals displayed in the dashboard are representative simulations, not actual experimental measurements.*
+
+#### 6. My Involvement and Engineering Assessment
+
+My involvement included:
+
+- Defining the project objectives and required system functionality.
+- Guiding AI-assisted development through iterative prompts, testing and refinement.
+- Adapting existing machine-learning knowledge to the project's requirements.
+- Studying and applying concepts from technical literature.
+- Evaluating model performance using prediction results and confusion matrices rather than relying only on accuracy.
+- Interpreting signal-processing outputs and visualisations in the context of bearing fault detection.
+
+**Tools and Platforms:** ChatGPT | Claude | SciSpace | Google Colab
